@@ -1,0 +1,1 @@
+I tried to do hand tracker with using mediapipe and opencv libraries it was a vibecoding project but I learned something interesting things about coding thats very cool I want to upgrade this project next weeks
