@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python --version)",
+      "PowerShell(pip --version)",
+      "PowerShell(python -c \"import cv2; img = cv2.imread\\('c:/Users/Kerim A��kg�z/Desktop/goruntuIsleme/hearts.png', cv2.IMREAD_UNCHANGED\\); print\\('shape:', img.shape\\)\")"
+    ]
+  }
+}
